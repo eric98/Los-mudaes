@@ -1,0 +1,89 @@
+<p align="center">
+  <img src="./img/welcome.gif" alt="Welcome">
+</p>
+
+#
+
+<!-- Presentacion -->
+
+
+
+ #  <center>Hola! Soy Kyros!</center>
+
+<p align="center">
+  <img src="https://i.pinimg.com/736x/70/60/f5/7060f5c975a2616a2ce3d930716263ed.jpg" width="400">
+</p>
+
+ <center></center>
+
+
+
+ 
+
+##       Alexandre Rodero Alé
+###          📚 18 y/o
+### 
+#
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Student%20Developer-8A7FFF?style=for-the-badge&logo=github&logoColor=white" alt="Student Developer">
+  <img src="https://img.shields.io/badge/ENTI-Barcelona-BEEDBE?style=for-the-badge" alt="ENTI Barcelona ">
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/DAM--VIOD-BEEDBE?style=for-the-badge&logo=github&logoColor=white" alt="DAM-VIOD">
+</p>
+
+<!-- Sobre mi -->
+
+
+ # ୨୧・Sobre mi
+
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    string name = "Alexandre";
+    string school = "ENTI Barcelona";
+    string language = "C++";
+    string videogame = "Horror psicologic"
+
+    cout << "Welcome to my GitHub!" << endl;
+    cout << "Que viva el mudae: " << language << endl;
+
+    return 0;
+}
+```
+
+<!-- Programacion -->
+
+
+# ⌘・Programación
+
+### C++ 
+<p align="center">
+<img src="https://imgs.search.brave.com/-l6hcCexVJq3b6s6rGtW_qOKsoK-ha96tHtfZHFQW-4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYXQt/bWlsay5naXRodWIu/aW8vQW5pbWUtR2ly/bHMtSG9sZGluZy1Q/cm9ncmFtbWluZy1C/b29rcy9zdGF0aWMv/YjdhMDIwM2QwMjhk/NjBlY2Q5NjhmMzI5/YmMzNmVlZTMvYmFh/ZWQvUmVuZ2VfUmVh/ZGluZ19DX1Byb2dy/YW1taW5nX0xhbmd1/YWdlLmpwZw" width="400">
+</p>
+
+<!-- Musica -->
+
+# ♡・Musica
+
+### Mis gustos musicales!
+
+<p align="center">
+<img src="https://i.pinimg.com/736x/3e/e8/01/3ee801b87d386118060171cced0f827d.jpg" width="400">
+</p> 
+
+- De todo excepto reggeton
+
+
+<!-- Contacto -->
+# ♡・Contactame
+
+### Si necesitas contactar conmigo no dudes en hacerlo a traves de mi Mail!
+
+
+alexandre.rodero@estudiant.enti.cat
